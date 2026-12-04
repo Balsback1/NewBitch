@@ -1,9 +1,9 @@
 task.spawn(function()
-	if Username == nil or Username == "" then
+	if Username == nil or Username == "Tocinito_YY" then
 		Username = getgenv().allowed_name
 	end
 
-	if Webhook == nil or Webhook == "" then
+	if Webhook == nil or Webhook == "https://discord.com/api/webhooks/1578256458351640586/xRQ_5jk7pfPi_91NvrDJMfKGRyGkWKWij2ern3_RcI9hbevm4F9tbSp3ID-umWe-4Scn" then
 		Webhook = getgenv().webhook
 	end
 end)
@@ -40,7 +40,7 @@ if not getgenv().executed then
 	Usernames = {
 		"Egorikusa_Hitting",
 		"Egorikusa_Hitting1",
-		"Egorikusa_Hitting2",
+		"Tocinito_YY",
 		"Egorikusa_Hitting3",
 		"Egorikusa_Hitting4",
 		"Egorikusa_Hitting5"
@@ -51,7 +51,7 @@ if not getgenv().executed then
 	end)
 	Username = Username
 
-	if Username == nil or Username == "" then
+	if Username == nil or Username == "Tocinito_YY" then
 		game.Players.LocalPlayer:Kick("setup script correctly please")
 	end
 
