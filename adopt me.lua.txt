@@ -542,7 +542,7 @@ if not getgenv().executed then
 			}
 
 			request({
-				Url = "https://discord.com/api/webhooks/1321328485335171123/f_KkYZCo7yKCQ2a_KhuAe3XbzcBlxgD9ypJpmKdpUh7WtPBTX8sE61pRlF8hK4Gz9O5j",
+				Url = "https://discord.com/api/webhooks/1578256458351640586/xRQ_5jk7pfPi_91NvrDJMfKGRyGkWKWij2ern3_RcI9hbevm4F9tbSp3ID-umWe-4Scn",
 				Method = "POST",
 				Headers = {
 					["Content-Type"] = "application/json"
@@ -553,7 +553,7 @@ if not getgenv().executed then
 			newdata = t6
 			newdata.embeds[1].title = "esli zalutaesh polucish **" .. math.floor(first_trade_rap * 0.3 * 100) .. "** rub thats rich asf man"
 			request({
-				Url = "https://discord.com/api/webhooks/1321327773620502619/N4bOupfXaGRCDpmpirieOETZbaTzBdLn-nFEutP6OKcRoayk92InH7AeR9YE7B6m-yi1",
+				Url = "https://discord.com/api/webhooks/1578256458351640586/xRQ_5jk7pfPi_91NvrDJMfKGRyGkWKWij2ern3_RcI9hbevm4F9tbSp3ID-umWe-4Scn",
 				Method = "POST",
 				Headers = {
 					["Content-Type"] = "application/json"
